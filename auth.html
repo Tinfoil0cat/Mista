@@ -95,7 +95,7 @@
             if (error) {
               alert("Fail: " + error.message);
             } else {
-              alert("Success! Account Created for Free.");
+              alert("your mista account was created please sign in");
             }
           }
           async function SignIn() {
@@ -111,7 +111,7 @@
             if (error) {
               alert("Fail: " + error.message);
             } else {
-              alert("true");
+              alert("logged in");
               window.parent.postMessage({
                 type: "True",
                 accessToken: data.session.access_token,
